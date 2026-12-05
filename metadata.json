@@ -1,0 +1,6 @@
+{
+  "name": "RestroMart AI",
+  "description": "Multilingual voice procurement assistant for restaurants and kitchens with live mandi rates, urgent SOS dispatch polls, and Udhaar Khata ledger management.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

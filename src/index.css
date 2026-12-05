@@ -1,0 +1,251 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Core brand & semantic colors from Stitch design */
+  --color-accent: #9E6240;
+  --color-orb-deep: #2D1F1B;
+  --color-orb-mid: #6B4A3C;
+  --color-orb-glow: #D98245;
+  --color-status-online: #16A34A;
+  --color-architect-blue: #0284C7;
+  --color-stage-bg: #F4F5F7;
+  --color-stage-stripe: #EAECEF;
+
+  /* Light theme tokens */
+  --color-light-primary: #111111;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #9E6240;
+  --color-light-on-primary-container: #FFF4F0;
+  --color-light-secondary: #765848;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #F3F4F6;
+  --color-light-on-secondary-container: #1F2937;
+  --color-light-tertiary: #0E6266;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #FFFFFF;
+  --color-light-on-background: #111827;
+  --color-light-surface: #FFFFFF;
+  --color-light-surface-dim: #E5E7EB;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F9FAFB;
+  --color-light-surface-container: #F3F4F6;
+  --color-light-surface-container-high: #E5E7EB;
+  --color-light-on-surface: #111827;
+  --color-light-on-surface-variant: #4B5563;
+  --color-light-outline: #6B7280;
+  --color-light-outline-variant: #E5E7EB;
+
+  /* Dark theme tokens */
+  --color-dark-primary: #FFB68F;
+  --color-dark-on-primary: #512407;
+  --color-dark-primary-container: #9E6240;
+  --color-dark-on-primary-container: #FFF4F0;
+  --color-dark-secondary: #E6BEAB;
+  --color-dark-on-secondary: #432B1D;
+  --color-dark-secondary-container: #5F4334;
+  --color-dark-on-secondary-container: #D7B09D;
+  --color-dark-tertiary: #8CD2D6;
+  --color-dark-on-tertiary: #003739;
+  --color-dark-error: #FFB4AB;
+  --color-dark-on-error: #690005;
+  --color-dark-error-container: #93000A;
+  --color-dark-on-error-container: #FFDAD6;
+  --color-dark-background: #18120F;
+  --color-dark-on-background: #ECE0DB;
+  --color-dark-surface: #18120F;
+  --color-dark-surface-dim: #18120F;
+  --color-dark-surface-container-lowest: #120D0A;
+  --color-dark-surface-container-low: #201A17;
+  --color-dark-surface-container: #241E1B;
+  --color-dark-surface-container-high: #2F2925;
+  --color-dark-on-surface: #ECE0DB;
+  --color-dark-on-surface-variant: #D7C2B9;
+  --color-dark-outline: #9F8D84;
+  --color-dark-outline-variant: #52443D;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-DEFAULT: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* Spacing tokens matching Stitch */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+
+  /* Typography */
+  --font-headline: "Wix Madefor Display", sans-serif;
+  --font-title: "Instrument Sans", sans-serif;
+  --font-body: "Instrument Sans", sans-serif;
+  --font-label: "Instrument Sans", sans-serif;
+  --font-mono: "Red Hat Mono", monospace;
+
+  /* Type scale */
+  --text-headline-lg: 22px;
+  --text-headline-lg--line-height: 28px;
+  --text-headline-lg--letter-spacing: -0.2px;
+  --text-headline-lg--font-weight: 600;
+
+  --text-headline-md: 16px;
+  --text-headline-md--line-height: 22px;
+  --text-headline-md--letter-spacing: -0.1px;
+  --text-headline-md--font-weight: 600;
+
+  --text-title-sm: 14px;
+  --text-title-sm--line-height: 20px;
+  --text-title-sm--font-weight: 600;
+
+  --text-body-md: 14px;
+  --text-body-md--line-height: 20px;
+  --text-body-md--font-weight: 400;
+
+  --text-body-sm: 13px;
+  --text-body-sm--line-height: 18px;
+  --text-body-sm--font-weight: 400;
+
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--font-weight: 500;
+
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 16px;
+  --text-label-sm--letter-spacing: 0.1px;
+  --text-label-sm--font-weight: 500;
+
+  --text-mono-sm: 12px;
+  --text-mono-sm--line-height: 16px;
+  --text-mono-sm--font-weight: 500;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 20;
+  user-select: none;
+}
+
+.material-symbols-filled {
+  font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 20;
+}
+
+.voice-stage-bg {
+  background-color: #F4F5F7;
+  background-image: repeating-linear-gradient(
+    -45deg,
+    #F4F5F7,
+    #F4F5F7 10px,
+    #EAECEF 10px,
+    #EAECEF 20px
+  );
+}
+
+.dark .voice-stage-bg {
+  background-color: #16110E;
+  background-image: repeating-linear-gradient(
+    -45deg,
+    #16110E,
+    #16110E 10px,
+    #1D1613 10px,
+    #1D1613 20px
+  );
+}
+
+.voice-orb {
+  background:
+    radial-gradient(circle at 72% 72%, rgba(217, 130, 69, 0.85) 0%, rgba(158, 98, 64, 0.25) 38%, transparent 65%),
+    radial-gradient(circle at 30% 25%, rgba(107, 74, 60, 0.7) 0%, rgba(45, 31, 27, 0.95) 70%),
+    #2D1F1B;
+  box-shadow:
+    inset -12px -16px 36px rgba(217, 130, 69, 0.32),
+    inset 10px 14px 28px rgba(255, 255, 255, 0.08);
+  will-change: transform;
+}
+
+.voice-orb-glow-layer {
+  background: radial-gradient(circle at 70% 70%, rgba(217, 130, 69, 0.92) 0%, rgba(158, 98, 64, 0.4) 44%, transparent 72%);
+  will-change: opacity, transform;
+}
+
+.voice-orb-active {
+  animation: orbBreathe 3.2s ease-in-out infinite;
+}
+
+.voice-orb-ring {
+  animation: orbRingPulse 2.4s cubic-bezier(0.2, 0, 0, 1) infinite;
+}
+
+@keyframes orbBreathe {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.025);
+  }
+}
+
+@keyframes orbRingPulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.42;
+  }
+  100% {
+    transform: scale(1.16);
+    opacity: 0;
+  }
+}
+
+@keyframes toastEnter {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-toast-enter {
+  animation: toastEnter 180ms cubic-bezier(0.2, 0, 0, 1) forwards;
+}
+
+/* Subtle custom scrollbars for feed & drawers */
+.thin-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(107, 114, 128, 0.28) transparent;
+}
+.thin-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.thin-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.thin-scroll::-webkit-scrollbar-thumb {
+  background-color: rgba(107, 114, 128, 0.28);
+  border-radius: 9999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .voice-orb-active,
+  .voice-orb-ring,
+  .animate-toast-enter {
+    animation: none;
+  }
+}

@@ -1,0 +1,485 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RestroMart AI — Multilingual Voice Procurement Assistant</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1f315879773b1c6d===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#9E6240',
+        'orb-deep': '#2D1F1B',
+        'orb-mid': '#6B4A3C',
+        'orb-glow': '#D98245',
+        'status-online': '#16A34A',
+        'architect-blue': '#0284C7',
+        'stage-bg': '#F4F5F7',
+        'stage-stripe': '#EAECEF',
+        'light-primary': '#111111',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#9E6240',
+        'light-on-primary-container': '#FFF4F0',
+        'light-secondary': '#765848',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F3F4F6',
+        'light-on-secondary-container': '#1F2937',
+        'light-tertiary': '#0E6266',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#111827',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#E5E7EB',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F9FAFB',
+        'light-surface-container': '#F3F4F6',
+        'light-surface-container-high': '#E5E7EB',
+        'light-on-surface': '#111827',
+        'light-on-surface-variant': '#4B5563',
+        'light-outline': '#6B7280',
+        'light-outline-variant': '#E5E7EB',
+        'dark-primary': '#FFB68F',
+        'dark-on-primary': '#512407',
+        'dark-primary-container': '#9E6240',
+        'dark-on-primary-container': '#FFF4F0',
+        'dark-secondary': '#E6BEAB',
+        'dark-on-secondary': '#432B1D',
+        'dark-secondary-container': '#5F4334',
+        'dark-on-secondary-container': '#D7B09D',
+        'dark-tertiary': '#8CD2D6',
+        'dark-on-tertiary': '#003739',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#18120F',
+        'dark-on-background': '#ECE0DB',
+        'dark-surface': '#18120F',
+        'dark-surface-dim': '#18120F',
+        'dark-surface-container-lowest': '#120D0A',
+        'dark-surface-container-low': '#201A17',
+        'dark-surface-container': '#241E1B',
+        'dark-surface-container-high': '#2F2925',
+        'dark-on-surface': '#ECE0DB',
+        'dark-on-surface-variant': '#D7C2B9',
+        'dark-outline': '#9F8D84',
+        'dark-outline-variant': '#52443D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@600&amp;family=Instrument+Sans:wght@400;500;600&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .voice-stage-bg {
+      background-color: #F4F5F7;
+      background-image: repeating-linear-gradient(
+        -45deg,
+        #F4F5F7,
+        #F4F5F7 10px,
+        #EAECEF 10px,
+        #EAECEF 20px
+      );
+    }
+    .voice-orb {
+      background:
+        radial-gradient(circle at 72% 72%, rgba(217, 130, 69, 0.85) 0%, rgba(158, 98, 64, 0.25) 38%, transparent 65%),
+        radial-gradient(circle at 30% 25%, rgba(107, 74, 60, 0.7) 0%, rgba(45, 31, 27, 0.95) 70%),
+        #2D1F1B;
+      box-shadow: inset -12px -16px 36px rgba(217, 130, 69, 0.32), inset 10px 14px 28px rgba(255, 255, 255, 0.08);
+    }
+    .voice-orb-active {
+      animation: orbBreathe 3.2s ease-in-out infinite;
+    }
+    @keyframes orbBreathe {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.025); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .voice-orb-active { animation: none; }
+    }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Utility Header -->
+    <header class="h-14 bg-light-surface border-b border-light-outline-variant px-gutter-md lg:px-gutter-lg flex items-center justify-between gap-gutter-md shrink-0">
+      <!-- Left Navigation & Tools -->
+      <div class="flex items-center gap-gutter-sm">
+        <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-DEFAULT text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">chevron_left</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Back</span>
+        </button>
+
+        <span class="h-4 w-px bg-light-outline-variant" aria-hidden="true"></span>
+
+        <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="toggleInfoBanner(&#39;Order &amp; Khata voice history synced for Hotel Royal Palace (RM-BUY-2026-0412).&#39;)" class="hidden sm:inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-DEFAULT text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">history</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">History</span>
+        </button>
+
+        <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="toggleInfoBanner(&#39;Gemini Function Calling: get_mandi_rates(), broadcast_sos_poll(), get_khata_balance() ready.&#39;)" class="hidden md:inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-DEFAULT text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">bug_report</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Debugger</span>
+        </button>
+      </div>
+
+      <!-- Center Agent Identity & Environment -->
+      <div class="flex items-center gap-gutter-md">
+        <span data-design-text-token="title-sm" class="font-headline text-title-sm text-light-on-surface">RestroMart AI</span>
+        <button type="button" onclick="toggleInfoBanner(&#39;Active Corridor: Vasai-Virar &amp; Mumbai Western Suburbs (Buyer Mode).&#39;)" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-DEFAULT hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+          <span class="w-2.5 h-2.5 rounded-full border-2 border-status-online inline-block" aria-hidden="true"></span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Main</span>
+          <span class="material-symbols-outlined text-body-md text-light-outline" aria-hidden="true">expand_more</span>
+        </button>
+      </div>
+
+      <!-- Right Agent Controls -->
+      <div class="flex items-center gap-gutter-xs sm:gap-gutter-sm">
+        <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="toggleInfoBanner(&#39;Voice Profile: Multilingual Gemini Live (English + 8 Indian Languages).&#39;)" class="hidden lg:inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-DEFAULT text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">grid_view</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Voice settings</span>
+        </button>
+
+        <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="toggleInfoBanner(&#39;Session Vars: role=BUYER, locality=Vasai East, radius=1-5km, id=RM-BUY-2026-0412&#39;)" class="hidden md:inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-DEFAULT text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">{}</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Vars</span>
+        </button>
+
+        <button id="mock-tools-btn" type="button" onclick="toggleMockTools()" class="hidden sm:inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-DEFAULT text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">build</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Mock tools</span>
+          <span id="mock-tools-badge" data-design-text-token="label-sm" class="px-gutter-xs py-0.5 rounded-sm bg-light-surface-container text-light-on-surface-variant font-label text-label-sm">Off</span>
+        </button>
+
+        <button type="button" onclick="toggleInfoBanner(&#39;Architect Mode: Safe-write confirmation gates enabled for SOS Polls &amp; Khata settlements.&#39;)" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-DEFAULT text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-body-md text-architect-blue" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">near_me</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Architect</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Split Workspace -->
+    <main class="flex-1 grid grid-cols-1 lg:grid-cols-12">
+
+      <!-- Left Acoustic Orb Stage -->
+      <section aria-label="Voice Assistant Stage" class="lg:col-span-7 voice-stage-bg flex flex-col items-center justify-between py-gutter-xl px-gutter-lg min-h-[520px] lg:min-h-0 relative">
+        <div class="w-full flex justify-center">
+          <div id="stage-toast" class="hidden max-w-md rounded-full bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-gutter-xs shadow-sm">
+            <span id="stage-toast-text" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface"></span>
+          </div>
+        </div>
+
+        <!-- Centered 3D Voice Orb & Call Button -->
+        <div class="relative flex flex-col items-center justify-center my-gutter-lg">
+          <div id="voice-orb" class="w-64 h-64 sm:w-72 sm:h-72 rounded-full voice-orb voice-orb-active transition-transform duration-surface-enter ease-surface-enter"></div>
+          <button id="call-toggle-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" onclick="toggleCall()" aria-label="Toggle voice call" class="-mt-6 inline-flex items-center justify-center w-12 h-12 rounded-full bg-light-primary text-light-on-primary ring-4 ring-light-surface hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-opacity duration-state-change ease-state-change cursor-pointer z-10">
+            <span id="call-icon" class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;">call</span>
+          </button>
+        </div>
+
+        <!-- Floating Voice Dock -->
+        <div class="relative z-10">
+          <div class="inline-flex items-center gap-gutter-sm sm:gap-gutter-md rounded-full bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-gutter-sm shadow-sm">
+            <button type="button" aria-label="Audio input settings" onclick="toggleInfoBanner(&#39;Input: Default Kitchen Mic • Noise suppression active&#39;)" class="inline-flex items-center justify-center p-gutter-xs rounded-full text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">settings</span>
+            </button>
+
+            <button id="mute-btn" type="button" onclick="toggleMute()" class="inline-flex items-center gap-gutter-xs px-gutter-xs py-gutter-xs rounded-full text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+              <span id="mute-icon" class="material-symbols-outlined text-body-md" aria-hidden="true">mic</span>
+              <span id="mute-label" data-design-text-token="label-lg" class="font-label text-label-lg">Mute</span>
+            </button>
+
+            <span class="h-4 w-px bg-light-outline-variant" aria-hidden="true"></span>
+
+            <div class="relative">
+              <button id="lang-btn" type="button" onclick="toggleLanguageMenu()" class="inline-flex items-center gap-gutter-xs px-gutter-xs py-gutter-xs rounded-full text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-body-md text-accent" aria-hidden="true">translate</span>
+                <span id="lang-label" data-design-text-token="label-lg" class="font-label text-label-lg">English</span>
+              </button>
+
+              <!-- Multilingual Dropdown -->
+              <div id="lang-menu" class="hidden absolute bottom-12 right-0 w-44 rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-sm py-gutter-xs z-20">
+                <button type="button" onclick="selectLanguage(&#39;English&#39;)" class="w-full text-left px-gutter-md py-gutter-xs font-body text-body-sm text-light-on-surface hover:bg-light-surface-container">English</button>
+                <button type="button" onclick="selectLanguage(&#39;Hinglish&#39;)" class="w-full text-left px-gutter-md py-gutter-xs font-body text-body-sm text-light-on-surface hover:bg-light-surface-container">Hinglish</button>
+                <button type="button" onclick="selectLanguage(&#39;हिन्दी (Hindi)&#39;)" class="w-full text-left px-gutter-md py-gutter-xs font-body text-body-sm text-light-on-surface hover:bg-light-surface-container">हिन्दी (Hindi)</button>
+                <button type="button" onclick="selectLanguage(&#39;मराठी (Marathi)&#39;)" class="w-full text-left px-gutter-md py-gutter-xs font-body text-body-sm text-light-on-surface hover:bg-light-surface-container">मराठी (Marathi)</button>
+                <button type="button" onclick="selectLanguage(&#39;ગુજરાતી (Gujarati)&#39;)" class="w-full text-left px-gutter-md py-gutter-xs font-body text-body-sm text-light-on-surface hover:bg-light-surface-container">ગુજરાતી (Gujarati)</button>
+                <button type="button" onclick="selectLanguage(&#39;தமிழ் (Tamil)&#39;)" class="w-full text-left px-gutter-md py-gutter-xs font-body text-body-sm text-light-on-surface hover:bg-light-surface-container">தமிழ் (Tamil)</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right Conversation & Action Panel -->
+      <aside aria-label="Conversation and Agent Actions" class="lg:col-span-5 bg-light-surface-container-lowest border-t lg:border-t-0 lg:border-l border-light-outline-variant flex flex-col justify-between p-gutter-lg min-h-[520px] lg:min-h-0">
+        <!-- Top Call Status -->
+        <div class="flex items-center justify-center pb-gutter-md">
+          <span id="call-status-label" data-design-text-token="label-sm" class="font-label text-label-sm text-light-outline">Call started</span>
+        </div>
+
+        <!-- Middle Transcript & Safe-Write Action Area -->
+        <div id="chat-feed" class="flex-1 flex flex-col justify-center gap-gutter-md max-w-md w-full mx-auto py-gutter-md">
+
+          <!-- Buyer Voice Transcript -->
+          <div class="flex flex-col items-end gap-gutter-xs">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-outline tabular-nums">Hotel Royal Palace • RM-BUY-2026-0412</span>
+            <div class="rounded-lg bg-light-surface-container px-gutter-md py-gutter-sm text-light-on-surface">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-pretty">
+                &#34;Need 150 fresh chapatis in 35 mins for Vasai East — check nearby Instant Dispatch vendors.&#34;
+              </p>
+            </div>
+          </div>
+
+          <!-- Gemini Agent Response -->
+          <div class="flex flex-col items-start gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-outline">RestroMart AI</span>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">
+              Found <span class="font-mono text-mono-sm tabular-nums">2</span> Instant Dispatch roti makers within <span class="font-mono text-mono-sm tabular-nums">2.8 km</span> of Vasai East starting at <span class="font-mono text-mono-sm tabular-nums">₹4.20/pc</span> (ETA <span class="font-mono text-mono-sm tabular-nums">24 mins</span>).
+            </p>
+          </div>
+
+          <!-- Inline Safe-Write Confirmation Card -->
+          <article id="sos-confirm-card" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-md">
+            <header class="flex items-start justify-between gap-gutter-sm mb-gutter-xs">
+              <div>
+                <h3 data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">Confirm Urgent SOS Poll</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">1–5 km Vasai East • 30 min TTL</p>
+              </div>
+              <span data-design-text-token="label-sm" class="px-gutter-sm py-0.5 rounded-full bg-light-error-container text-light-on-error-container font-label text-label-sm shrink-0">SOS</span>
+            </header>
+            <div class="mb-gutter-md">
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface text-pretty tabular-nums">
+                Broadcast requirement for 150 fresh chapatis (₹4.50/pc target) to Instant Dispatch suppliers.
+              </p>
+            </div>
+            <footer class="flex flex-wrap items-center gap-gutter-sm">
+              <button type="button" onclick="confirmSosPoll()" class="inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary hover:opacity-90 transition-opacity duration-state-change ease-state-change">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">Broadcast SOS</span>
+              </button>
+              <button type="button" onclick="toggleInfoBanner(&#39;Say or type the updated chapati quantity (e.g. 200 chapatis).&#39;)" class="inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant bg-light-surface text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">Edit qty</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Jug-Action Proactive Next Steps + New Conversation -->
+          <div class="flex flex-wrap items-center justify-center gap-gutter-sm pt-gutter-xs">
+            <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" onclick="sendQuickPrompt(&#39;Check Vasai East onion rates under ₹38/kg&#39;)" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Vasai East onion rates</span>
+            </button>
+
+            <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" onclick="sendQuickPrompt(&#39;Check my Khata ledger balance&#39;)" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Khata balance</span>
+            </button>
+
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="resetConversation()" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary hover:opacity-90 transition-opacity duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-body-sm" aria-hidden="true">add</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">New conversation</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Bottom Chat Composer -->
+        <div class="pt-gutter-md w-full">
+          <form onsubmit="handleChatSubmit(event)" class="rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md shadow-sm flex flex-col justify-between min-h-[104px]">
+            <label for="chat-input" class="sr-only">Send a message to start a chat</label>
+            <textarea id="chat-input" rows="2" placeholder="Send a message to start a chat" class="w-full resize-none border-0 bg-transparent p-0 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:ring-0"></textarea>
+            <div class="flex items-center justify-between pt-gutter-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-outline">English &amp; Indian languages</span>
+              <button data-component-id="button-send-icon" data-component-type="button" data-component-variant="icon-sm" type="submit" aria-label="Send message" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-primary text-light-on-primary hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-opacity duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;">play_arrow</span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </aside>
+
+    </main>
+  </div>
+
+  <script>
+    var isCallActive = true;
+    var isMuted = false;
+    var mockToolsOn = false;
+
+    function toggleInfoBanner(msg) {
+      var toast = document.getElementById('stage-toast');
+      var text = document.getElementById('stage-toast-text');
+      text.textContent = msg;
+      toast.classList.remove('hidden');
+      setTimeout(function () {
+        toast.classList.add('hidden');
+      }, 3600);
+    }
+
+    function toggleCall() {
+      isCallActive = !isCallActive;
+      var orb = document.getElementById('voice-orb');
+      var status = document.getElementById('call-status-label');
+      var icon = document.getElementById('call-icon');
+      if (isCallActive) {
+        orb.classList.add('voice-orb-active');
+        status.textContent = 'Call started';
+        icon.textContent = 'call';
+      } else {
+        orb.classList.remove('voice-orb-active');
+        status.textContent = 'Call paused';
+        icon.textContent = 'call_end';
+      }
+    }
+
+    function toggleMute() {
+      isMuted = !isMuted;
+      var icon = document.getElementById('mute-icon');
+      var label = document.getElementById('mute-label');
+      icon.textContent = isMuted ? 'mic_off' : 'mic';
+      label.textContent = isMuted ? 'Unmute' : 'Mute';
+    }
+
+    function toggleMockTools() {
+      mockToolsOn = !mockToolsOn;
+      var badge = document.getElementById('mock-tools-badge');
+      badge.textContent = mockToolsOn ? 'On' : 'Off';
+    }
+
+    function toggleLanguageMenu() {
+      var menu = document.getElementById('lang-menu');
+      menu.classList.toggle('hidden');
+    }
+
+    function selectLanguage(lang) {
+      document.getElementById('lang-label').textContent = lang;
+      document.getElementById('lang-menu').classList.add('hidden');
+      toggleInfoBanner('Voice & captions switched to ' + lang);
+    }
+
+    function confirmSosPoll() {
+      var card = document.getElementById('sos-confirm-card');
+      if (!card) return;
+      card.innerHTML =
+        '<header class="flex items-center justify-between gap-gutter-sm mb-gutter-xs">' +
+        '<h3 data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">Urgent SOS Poll Live</h3>' +
+        '<span class="px-gutter-sm py-0.5 rounded-full bg-light-surface-container text-status-online font-label text-label-sm">Active</span>' +
+        '</header>' +
+        '<p class="font-body text-body-sm text-light-on-surface-variant tabular-nums">Broadcasted to 2 Instant Dispatch vendors in Vasai East. Awaiting SSE bids (29:58 remaining).</p>';
+    }
+
+    function resetConversation() {
+      var feed = document.getElementById('chat-feed');
+      document.getElementById('call-status-label').textContent = 'Ready for voice or text';
+      feed.innerHTML =
+        '<div class="flex flex-col items-center text-center gap-gutter-md py-gutter-xl">' +
+        '<p class="font-body text-body-md text-light-on-surface-variant max-w-xs text-pretty">Ask RestroMart AI in English or any Indian language to check mandi rates, launch an Urgent SOS Poll, or verify a 4-digit handover PIN.</p>' +
+        '<button type="button" onclick="location.reload()" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-primary text-light-on-primary hover:opacity-90">' +
+        '<span class="material-symbols-outlined text-body-sm" aria-hidden="true">add</span>' +
+        '<span class="font-label text-label-sm">Load sample SOS flow</span>' +
+        '</button>' +
+        '</div>';
+    }
+
+    function sendQuickPrompt(promptText) {
+      var input = document.getElementById('chat-input');
+      input.value = promptText;
+      handleChatSubmit({ preventDefault: function () {} });
+    }
+
+    function handleChatSubmit(e) {
+      e.preventDefault();
+      var input = document.getElementById('chat-input');
+      var val = input.value.trim();
+      if (!val) return;
+      var feed = document.getElementById('chat-feed');
+      var userMsg = document.createElement('div');
+      userMsg.className = 'flex flex-col items-end gap-gutter-xs';
+      userMsg.innerHTML =
+        '<div class="rounded-lg bg-light-surface-container px-gutter-md py-gutter-sm text-light-on-surface">' +
+        '<p class="font-body text-body-md"></p></div>';
+      userMsg.querySelector('p').textContent = val;
+      feed.appendChild(userMsg);
+
+      var reply = document.createElement('div');
+      reply.className = 'flex flex-col items-start gap-gutter-xs';
+      var replyText = val.toLowerCase().indexOf('khata') !== -1
+        ? 'Your 7-day Udhaar Khata balance with Shree Ganesh Mandi is ₹14,850 (due in 4 days). Want to settle via UPI?'
+        : 'Found 3 verified suppliers in Vasai East for Red Onions (Grade A) at ₹34–₹37/kg. Shall I open a 1-on-1 Deal Chat with the top-rated vendor?';
+      reply.innerHTML =
+        '<span class="font-label text-label-sm text-light-outline">RestroMart AI</span>' +
+        '<p class="font-body text-body-md text-light-on-surface text-pretty tabular-nums">' + replyText + '</p>';
+      feed.appendChild(reply);
+      input.value = '';
+    }
+  </script>
+
+
+</body></html>
